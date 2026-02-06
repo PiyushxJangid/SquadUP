@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - SquadUp</title>
+    <meta name="description" content="Your SquadUp profile">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <h1>SquadUp</h1>
+                    </a>
+                </div>
+                <nav class="navbar-menu" id="navbar-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="profile.html" class="active">Profile</a></li>
+                    </ul>
+                </nav>
+                <div class="navbar-actions">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                    <button class="navbar-toggle" id="navbar-toggle">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Profile Header -->
+    <section class="profile-header">
+        <div class="container">
+            <div class="profile-cover">
+                <div class="profile-cover-edit">
+                    <button class="btn btn-sm btn-light">
+                        <i data-feather="edit"></i> Edit Cover
+                    </button>
+                </div>
+            </div>
+            <div class="profile-info">
+                <div class="profile-avatar-container">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Jordan Taylor" class="profile-avatar">
+                </div>
+                <div class="profile-actions">
+                    <button class="btn btn-outline btn-sm">
+                        <i data-feather="message-square"></i> Message
+                    </button>
+                    <button class="btn btn-primary btn-sm">
+                        <i data-feather="edit-2"></i> Edit Profile
+                    </button>
+                </div>
+                <div class="profile-details">
+                    <h1 class="profile-name">Jordan Taylor</h1>
+                    <p class="profile-title">Computer Science Student</p>
+                    <div class="profile-meta">
+                        <div class="profile-meta-item">
+                            <i data-feather="map-pin"></i>
+                            <span>Palo Alto, CA</span>
+                        </div>
+                        <div class="profile-meta-item">
+                            <i data-feather="user"></i>
+                            <span>Stanford University</span>
+                        </div>
+                        <div class="profile-meta-item">
+                            <i data-feather="star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-stats">
+                    <div class="profile-stat">
+                        <div class="stat-value">12</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="profile-stat">
+                        <div class="stat-value">65</div>
+                        <div class="stat-label">Connections</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Tabs -->
+    <section class="profile-tabs">
+        <div class="container">
+            <div class="tab-header">
+                <button class="tab-btn active" data-tab="about">About</button>
+                <button class="tab-btn" data-tab="projects">Projects</button>
+                <button class="tab-btn" data-tab="network">Network</button>
+            </div>
+            
+            <div class="tab-content active" id="about-tab">
+                <div class="profile-about-grid">
+                    <div class="profile-about-main">
+                        <!-- Bio -->
+                        <div class="profile-card">
+                            <div class="profile-card-header">
+                                <h3>About</h3>
+                            </div>
+                            <div class="profile-card-body">
+                                <p>Junior at Stanford University with a passion for full-stack development and AI. Looking for innovative projects and collaborative opportunities in software development.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Skills and Interests -->
+                        <div class="skills-interests-grid">
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3>Skills</h3>
+                                </div>
+                                <div class="profile-card-body">
+                                    <div class="skills-tags">
+                                        <span class="skill-tag">JavaScript</span>
+                                        <span class="skill-tag">React</span>
+                                        <span class="skill-tag">Node.js</span>
+                                        <span class="skill-tag">Python</span>
+                                        <span class="skill-tag">Machine Learning</span>
+                                        <span class="skill-tag">MongoDB</span>
+                                        <span class="skill-tag">GraphQL</span>
+                                        <span class="skill-tag">TypeScript</span>
+                                        <span class="skill-tag">Docker</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="profile-card">
+                                <div class="profile-card-header">
+                                    <h3>Interests</h3>
+                                </div>
+                                <div class="profile-card-body">
+                                    <div class="interests-tags">
+                                        <span class="interest-tag">Artificial Intelligence</span>
+                                        <span class="interest-tag">Web Development</span>
+                                        <span class="interest-tag">Mobile Apps</span>
+                                        <span class="interest-tag">Education Tech</span>
+                                        <span class="interest-tag">Open Source</span>
+                                        <span class="interest-tag">UI/UX Design</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Education -->
+                        <div class="profile-card">
+                            <div class="profile-card-header">
+                                <h3>Education</h3>
+                            </div>
+                            <div class="profile-card-body">
+                                <div class="education-items">
+                                    <div class="education-item">
+                                        <h4>Stanford University</h4>
+                                        <p>Bachelor of Science in Computer Science</p>
+                                        <div class="education-year">
+                                            <i data-feather="calendar"></i>
+                                            <span>2022 - 2026</span>
+                                        </div>
+                                    </div>
+                                    <div class="education-item">
+                                        <h4>Online Courses</h4>
+                                        <p>Machine Learning Specialization, Coursera</p>
+                                        <div class="education-year">
+                                            <i data-feather="calendar"></i>
+                                            <span>2023</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-about-sidebar">
+                        <!-- Contact Information -->
+                        <div class="profile-card">
+                            <div class="profile-card-header">
+                                <h3>Contact Information</h3>
+                            </div>
+                            <div class="profile-card-body">
+                                <div class="contact-info">
+                                    <a href="mailto:jordan.taylor@stanford.edu" class="contact-item">
+                                        <i data-feather="mail"></i>
+                                        <span>jordan.taylor@stanford.edu</span>
+                                    </a>
+                                    <a href="https://github.com/jordantaylor" target="_blank" class="contact-item">
+                                        <i data-feather="github"></i>
+                                        <span>github.com/jordantaylor</span>
+                                    </a>
+                                    <a href="https://linkedin.com/in/jordantaylor" target="_blank" class="contact-item">
+                                        <i data-feather="linkedin"></i>
+                                        <span>linkedin.com/in/jordantaylor</span>
+                                    </a>
+                                    <a href="https://jordantaylor.dev" target="_blank" class="contact-item">
+                                        <i data-feather="globe"></i>
+                                        <span>jordantaylor.dev</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Availability -->
+                        <div class="profile-card">
+                            <div class="profile-card-header">
+                                <h3>Availability</h3>
+                            </div>
+                            <div class="profile-card-body">
+                                <div class="availability-status">
+                                    <div class="availability-badge available">Available for New Projects</div>
+                                    <p>Currently looking for teammates for collaborative projects.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="projects-tab">
+                <div class="projects-header">
+                    <h2>My Projects</h2>
+                    <button class="btn btn-primary">
+                        <i data-feather="file-text"></i> New Project
+                    </button>
+                </div>
+                
+                <div class="projects-grid" id="profile-projects">
+                    <!-- Projects will be loaded dynamically -->
+                </div>
+            </div>
+            
+            <div class="tab-content" id="network-tab">
+                <div class="network-header">
+                    <h2>My Network</h2>
+                    <button class="btn btn-primary">
+                        <i data-feather="users"></i> Find Connections
+                    </button>
+                </div>
+                
+                <div class="connections-grid" id="profile-connections">
+                    <!-- Team members will be loaded here -->
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                        </div>
+                        <h3 class="member-name">Emily Chen</h3>
+                        <p class="member-role">UX/UI Designer</p>
+                        <div class="member-university">Stanford University</div>
+                        <p class="member-bio">UX/UI designer with a passion for creating intuitive and accessible interfaces.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">UI Design</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">User Research</span>
+                        </div>
+                        <div class="member-footer">
+                            <div class="member-rating">
+                                <i data-feather="star"></i> 4.9
+                            </div>
+                            <div class="member-projects">12 Projects</div>
+                        </div>
+                        <button class="btn btn-primary btn-sm btn-full">View Profile</button>
+                    </div>
+
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/8.jpg" alt="Marco Rodriguez">
+                        </div>
+                        <h3 class="member-name">Marco Rodriguez</h3>
+                        <p class="member-role">Backend Developer</p>
+                        <div class="member-university">MIT</div>
+                        <p class="member-bio">Backend developer specializing in Node.js and database design.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">Express</span>
+                        </div>
+                        <div class="member-footer">
+                            <div class="member-rating">
+                                <i data-feather="star"></i> 4.7
+                            </div>
+                            <div class="member-projects">8 Projects</div>
+                        </div>
+                        <button class="btn btn-primary btn-sm btn-full">View Profile</button>
+                    </div>
+
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/9.jpg" alt="Aisha Johnson">
+                        </div>
+                        <h3 class="member-name">Aisha Johnson</h3>
+                        <p class="member-role">ML Engineer</p>
+                        <div class="member-university">UC Berkeley</div>
+                        <p class="member-bio">Machine learning engineer with experience in computer vision and NLP applications.</p>
+                        <div class="member-skills">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">NLP</span>
+                        </div>
+                        <div class="member-footer">
+                            <div class="member-rating">
+                                <i data-feather="star"></i> 4.8
+                            </div>
+                            <div class="member-projects">6 Projects</div>
+                        </div>
+                        <button class="btn btn-primary btn-sm btn-full">View Profile</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>SquadUp</h2>
+                    <p>Connect. Collaborate. Create.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-feather="twitter"></i></a>
+                        <a href="#"><i data-feather="facebook"></i></a>
+                        <a href="#"><i data-feather="instagram"></i></a>
+                        <a href="#"><i data-feather="github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest updates.</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SquadUp. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/profile.js"></script>
+    <script>
+        // Initialize Feather icons
+        feather.replace();
+        
+        // Load profile projects
+        document.addEventListener("DOMContentLoaded", function() {
+            const profileProjects = document.getElementById('profile-projects');
+            if (profileProjects) {
+                // Take only the first 3 projects for the profile page
+                const userProjects = projects.slice(0, 3);
+                userProjects.forEach(project => {
+                    project.createdBy = {
+                        name: "Jordan Taylor",
+                        avatar: "https://randomuser.me/api/portraits/men/32.jpg"
+                    };
+                    const projectCard = createProjectCard(project);
+                    profileProjects.appendChild(projectCard);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

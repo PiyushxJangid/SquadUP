@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - SquadUp</title>
+    <meta name="description" content="Chat with your team members">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <h1>SquadUp</h1>
+                    </a>
+                </div>
+                <nav class="navbar-menu" id="navbar-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="messages.html" class="active">Messages</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </nav>
+                <div class="navbar-actions">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                    <button class="navbar-toggle" id="navbar-toggle">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Messages Section -->
+    <section class="messages-section">
+        <div class="container">
+            <div class="messages-container">
+                <!-- Conversations Sidebar -->
+                <div class="conversations-sidebar">
+                    <div class="conversations-header">
+                        <h2>Messages</h2>
+                        <button class="btn-icon">
+                            <i data-feather="plus"></i>
+                        </button>
+                    </div>
+                    <div class="conversations-search">
+                        <i data-feather="search"></i>
+                        <input type="text" placeholder="Search conversations...">
+                    </div>
+                    <div class="conversations-list">
+                        <div class="conversation-item active">
+                            <div class="conversation-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                <span class="status-indicator online"></span>
+                            </div>
+                            <div class="conversation-content">
+                                <div class="conversation-info">
+                                    <h4>Emily Chen</h4>
+                                    <span class="conversation-time">10:30 AM</span>
+                                </div>
+                                <p class="conversation-preview">Let's discuss the project timeline.</p>
+                            </div>
+                            <div class="conversation-unread">2</div>
+                        </div>
+                        <div class="conversation-item">
+                            <div class="conversation-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/8.jpg" alt="Marco Rodriguez">
+                                <span class="status-indicator online"></span>
+                            </div>
+                            <div class="conversation-content">
+                                <div class="conversation-info">
+                                    <h4>Marco Rodriguez</h4>
+                                    <span class="conversation-time">Yesterday</span>
+                                </div>
+                                <p class="conversation-preview">I've pushed the changes to the repository.</p>
+                            </div>
+                        </div>
+                        <div class="conversation-item">
+                            <div class="conversation-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/9.jpg" alt="Aisha Johnson">
+                            </div>
+                            <div class="conversation-content">
+                                <div class="conversation-info">
+                                    <h4>Aisha Johnson</h4>
+                                    <span class="conversation-time">Yesterday</span>
+                                </div>
+                                <p class="conversation-preview">Can we meet at the library tomorrow?</p>
+                            </div>
+                        </div>
+                        <div class="conversation-item">
+                            <div class="conversation-avatar group">
+                                <span>TA</span>
+                            </div>
+                            <div class="conversation-content">
+                                <div class="conversation-info">
+                                    <h4>Team Alpha</h4>
+                                    <span class="conversation-time">Monday</span>
+                                </div>
+                                <p class="conversation-preview">Alex: I'll create the presentation slides.</p>
+                            </div>
+                        </div>
+                        <div class="conversation-item">
+                            <div class="conversation-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/10.jpg" alt="Jordan Lee">
+                            </div>
+                            <div class="conversation-content">
+                                <div class="conversation-info">
+                                    <h4>Jordan Lee</h4>
+                                    <span class="conversation-time">Monday</span>
+                                </div>
+                                <p class="conversation-preview">Thanks for your help with the code review!</p>
+                            </div>
+                        </div>
+                        <div class="conversation-item">
+                            <div class="conversation-avatar group">
+                                <span>HT</span>
+                            </div>
+                            <div class="conversation-content">
+                                <div class="conversation-info">
+                                    <h4>Hackathon Team</h4>
+                                    <span class="conversation-time">Last week</span>
+                                </div>
+                                <p class="conversation-preview">Sam: Don't forget our meeting at 7PM.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chat Area -->
+                <div class="chat-area">
+                    <!-- Chat Header -->
+                    <div class="chat-header">
+                        <div class="chat-contact-info">
+                            <div class="conversation-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                <span class="status-indicator online"></span>
+                            </div>
+                            <div>
+                                <h3>Emily Chen</h3>
+                                <span class="chat-status">Online</span>
+                            </div>
+                        </div>
+                        <div class="chat-actions">
+                            <button class="btn-icon">
+                                <i data-feather="phone"></i>
+                            </button>
+                            <button class="btn-icon">
+                                <i data-feather="video"></i>
+                            </button>
+                            <button class="btn-icon">
+                                <i data-feather="more-horizontal"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Chat Messages -->
+                    <div class="chat-messages">
+                        <div class="message-date-divider">
+                            <span>Today</span>
+                        </div>
+                        
+                        <div class="message-container">
+                            <div class="message received">
+                                <div class="message-avatar">
+                                    <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-sender">Emily Chen</div>
+                                    <div class="message-bubble">
+                                        <p>Hi there! I saw your project posting about the campus navigation app.</p>
+                                    </div>
+                                    <div class="message-time">10:15 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message sent">
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>Hey Emily! Yes, I'm looking for a UX designer and a backend developer for that project.</p>
+                                    </div>
+                                    <div class="message-time">10:18 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message received">
+                                <div class="message-avatar">
+                                    <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>That sounds perfect! I specialize in UX design and have experience with mobile interfaces. Would you be open to discussing the project requirements?</p>
+                                    </div>
+                                    <div class="message-time">10:20 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message sent">
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>Absolutely! I'd love to chat about it. Here are some of the key features we're planning to implement:</p>
+                                    </div>
+                                    <div class="message-time">10:22 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message sent">
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>1. Interactive campus map<br>
+                                        2. Classroom finder<br>
+                                        3. Event locations<br>
+                                        4. Building hours<br>
+                                        5. Crowdedness indicators</p>
+                                    </div>
+                                    <div class="message-time">10:23 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message received">
+                                <div class="message-avatar">
+                                    <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>This looks really interesting! I've actually worked on something similar before. I have some ideas for how to make the UI intuitive and accessible.</p>
+                                    </div>
+                                    <div class="message-time">10:25 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message received">
+                                <div class="message-avatar">
+                                    <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>When are you hoping to start the project? And what's your timeline for completion?</p>
+                                    </div>
+                                    <div class="message-time">10:26 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message sent">
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>I'm planning to start next week and hoping to complete a first version by the end of the semester (about 8 weeks).</p>
+                                    </div>
+                                    <div class="message-time">10:28 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message sent">
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>Would you be available to meet for coffee this week to discuss the project in more detail?</p>
+                                    </div>
+                                    <div class="message-time">10:29 AM</div>
+                                </div>
+                            </div>
+                            
+                            <div class="message received">
+                                <div class="message-avatar">
+                                    <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>That timeline works for me! And yes, I'd love to meet up. How about Thursday at 3PM at the campus coffee shop?</p>
+                                    </div>
+                                    <div class="message-time">10:30 AM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Chat Input -->
+                    <div class="chat-input-container">
+                        <div class="chat-input">
+                            <button class="btn-icon">
+                                <i data-feather="paperclip"></i>
+                            </button>
+                            <input type="text" placeholder="Type a message...">
+                            <button class="btn-icon">
+                                <i data-feather="image"></i>
+                            </button>
+                            <button class="btn-icon">
+                                <i data-feather="smile"></i>
+                            </button>
+                        </div>
+                        <button class="btn-send">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>SquadUp</h2>
+                    <p>Connect. Collaborate. Create.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-feather="twitter"></i></a>
+                        <a href="#"><i data-feather="facebook"></i></a>
+                        <a href="#"><i data-feather="instagram"></i></a>
+                        <a href="#"><i data-feather="github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest updates.</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SquadUp. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/ui.js"></script>
+    <script>
+        // Initialize Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>

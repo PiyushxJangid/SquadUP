@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SquadUp</title>
+    <meta name="description" content="Your project collaboration dashboard">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <h1>SquadUp</h1>
+                    </a>
+                </div>
+                <nav class="navbar-menu" id="navbar-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </nav>
+                <div class="navbar-actions">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                    <button class="navbar-toggle" id="navbar-toggle">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Header -->
+    <section class="dashboard-header">
+        <div class="container">
+            <h1>Welcome back, Jordan!</h1>
+            <p>Here's what's happening with your projects and connections.</p>
+        </div>
+    </section>
+
+    <!-- Dashboard Content -->
+    <section class="dashboard-content">
+        <div class="container">
+            <div class="dashboard-grid">
+                <!-- Main Content Area -->
+                <div class="dashboard-main">
+                    <!-- Stats Cards -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-feather="file-text"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value">3</div>
+                                <div class="stat-label">Active Projects</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-feather="users"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value">12</div>
+                                <div class="stat-label">Connections</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-feather="message-square"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value">5</div>
+                                <div class="stat-label">Unread Messages</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-feather="calendar"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value">2</div>
+                                <div class="stat-label">Upcoming Events</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Projects Tab Section -->
+                    <div class="dashboard-tabs">
+                        <div class="tab-header">
+                            <button class="tab-btn active" data-tab="projects">Your Projects</button>
+                            <button class="tab-btn" data-tab="recommended">Recommended Teams</button>
+                        </div>
+                        
+                        <div class="tab-content active" id="projects-tab">
+                            <div class="tab-content-header">
+                                <h2>Your Projects</h2>
+                                <button class="btn btn-outline btn-sm">
+                                    <i data-feather="plus"></i> New Project
+                                </button>
+                            </div>
+                            
+                            <div class="projects-grid" id="dashboard-projects">
+                                <!-- Projects will be loaded here via JavaScript -->
+                            </div>
+                            
+                            <div class="show-all">
+                                <a href="projects.html" class="btn-link">View All Projects <i data-feather="chevron-right"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-content" id="recommended-tab">
+                            <div class="tab-content-header">
+                                <h2>Recommended Team Members</h2>
+                                <button class="btn btn-outline btn-sm">
+                                    <i data-feather="users"></i> Browse All
+                                </button>
+                            </div>
+                            
+                            <div class="team-members-grid" id="dashboard-members">
+                                <!-- Team members will be loaded here -->
+                                <div class="member-card">
+                                    <div class="member-avatar">
+                                        <img src="https://randomuser.me/api/portraits/women/7.jpg" alt="Emily Chen">
+                                    </div>
+                                    <h3 class="member-name">Emily Chen</h3>
+                                    <p class="member-role">UX/UI Designer</p>
+                                    <div class="member-university">Stanford University</div>
+                                    <div class="member-skills">
+                                        <span class="skill-tag">UI Design</span>
+                                        <span class="skill-tag">Figma</span>
+                                        <span class="skill-tag">User Research</span>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm btn-full">View Profile</button>
+                                </div>
+
+                                <div class="member-card">
+                                    <div class="member-avatar">
+                                        <img src="https://randomuser.me/api/portraits/men/8.jpg" alt="Marco Rodriguez">
+                                    </div>
+                                    <h3 class="member-name">Marco Rodriguez</h3>
+                                    <p class="member-role">Backend Developer</p>
+                                    <div class="member-university">MIT</div>
+                                    <div class="member-skills">
+                                        <span class="skill-tag">Node.js</span>
+                                        <span class="skill-tag">MongoDB</span>
+                                        <span class="skill-tag">Express</span>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm btn-full">View Profile</button>
+                                </div>
+
+                                <div class="member-card">
+                                    <div class="member-avatar">
+                                        <img src="https://randomuser.me/api/portraits/women/9.jpg" alt="Aisha Johnson">
+                                    </div>
+                                    <h3 class="member-name">Aisha Johnson</h3>
+                                    <p class="member-role">ML Engineer</p>
+                                    <div class="member-university">UC Berkeley</div>
+                                    <div class="member-skills">
+                                        <span class="skill-tag">Python</span>
+                                        <span class="skill-tag">TensorFlow</span>
+                                        <span class="skill-tag">NLP</span>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm btn-full">View Profile</button>
+                                </div>
+                            </div>
+                            
+                            <div class="show-all">
+                                <a href="#" class="btn-link">View More Recommendations <i data-feather="chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar Content -->
+                <div class="dashboard-sidebar">
+                    <!-- Notifications -->
+                    <div class="dashboard-widget">
+                        <div class="widget-header">
+                            <h3>Notifications</h3>
+                            <i data-feather="bell"></i>
+                        </div>
+                        <div class="widget-content">
+                            <div class="notification unread">
+                                <h4>New project match</h4>
+                                <p>Your skills match 'AI-Powered Study Assistant' project</p>
+                                <div class="notification-time">
+                                    <i data-feather="clock"></i> 2 hours ago
+                                </div>
+                            </div>
+                            <div class="notification unread">
+                                <h4>Team invitation</h4>
+                                <p>Emily Chen invited you to join 'Campus Navigation App'</p>
+                                <div class="notification-time">
+                                    <i data-feather="clock"></i> Yesterday
+                                </div>
+                            </div>
+                            <div class="notification">
+                                <h4>Upcoming deadline</h4>
+                                <p>Your project 'Smart Classroom' is due in 3 days</p>
+                                <div class="notification-time">
+                                    <i data-feather="clock"></i> 2 days ago
+                                </div>
+                            </div>
+                        </div>
+                        <div class="widget-footer">
+                            <a href="#" class="btn-link">View All <i data-feather="chevron-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Upcoming Events -->
+                    <div class="dashboard-widget">
+                        <div class="widget-header">
+                            <h3>Upcoming Events</h3>
+                            <i data-feather="calendar"></i>
+                        </div>
+                        <div class="widget-content">
+                            <div class="event-card">
+                                <h4>Spring Hackathon 2023</h4>
+                                <div class="event-detail">
+                                    <i data-feather="calendar"></i> April 15-17, 2023
+                                </div>
+                                <div class="event-detail">
+                                    <i data-feather="map-pin"></i> Main Campus, Building C
+                                </div>
+                            </div>
+                            <div class="event-card">
+                                <h4>AI in Education Workshop</h4>
+                                <div class="event-detail">
+                                    <i data-feather="calendar"></i> April 22, 2023
+                                </div>
+                                <div class="event-detail">
+                                    <i data-feather="map-pin"></i> Virtual Event
+                                </div>
+                            </div>
+                            <div class="event-card">
+                                <h4>Project Demo Day</h4>
+                                <div class="event-detail">
+                                    <i data-feather="calendar"></i> May 5, 2023
+                                </div>
+                                <div class="event-detail">
+                                    <i data-feather="map-pin"></i> Innovation Center
+                                </div>
+                            </div>
+                        </div>
+                        <div class="widget-footer">
+                            <a href="#" class="btn-link">View Calendar <i data-feather="chevron-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Actions -->
+                    <div class="dashboard-widget">
+                        <div class="widget-header">
+                            <h3>Quick Actions</h3>
+                        </div>
+                        <div class="widget-content">
+                            <a href="projects.html" class="quick-action">
+                                <div class="quick-action-icon">
+                                    <i data-feather="plus"></i>
+                                </div>
+                                <span>Create new project</span>
+                            </a>
+                            <a href="messages.html" class="quick-action">
+                                <div class="quick-action-icon">
+                                    <i data-feather="message-square"></i>
+                                </div>
+                                <span>Check messages</span>
+                            </a>
+                            <a href="profile.html" class="quick-action">
+                                <div class="quick-action-icon">
+                                    <i data-feather="users"></i>
+                                </div>
+                                <span>Find team members</span>
+                            </a>
+                            <a href="#" class="quick-action">
+                                <div class="quick-action-icon">
+                                    <i data-feather="calendar"></i>
+                                </div>
+                                <span>View calendar</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>SquadUp</h2>
+                    <p>Connect. Collaborate. Create.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-feather="twitter"></i></a>
+                        <a href="#"><i data-feather="facebook"></i></a>
+                        <a href="#"><i data-feather="instagram"></i></a>
+                        <a href="#"><i data-feather="github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest updates.</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SquadUp. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script>
+        // Initialize Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>

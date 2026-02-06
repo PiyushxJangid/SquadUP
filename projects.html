@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - SquadUp</title>
+    <meta name="description" content="Browse and join exciting projects">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <h1>SquadUp</h1>
+                    </a>
+                </div>
+                <nav class="navbar-menu" id="navbar-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html" class="active">Projects</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="messages.html">Messages</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </nav>
+                <div class="navbar-actions">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                    <button class="navbar-toggle" id="navbar-toggle">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Projects Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Explore Projects</h1>
+            <p>Find the perfect project to join or create your own</p>
+        </div>
+    </section>
+
+    <!-- Projects Controls -->
+    <section class="projects-controls">
+        <div class="container">
+            <div class="controls-grid">
+                <div class="search-filter-row">
+                    <div class="search-box">
+                        <i data-feather="search"></i>
+                        <input type="text" id="project-search" placeholder="Search projects...">
+                    </div>
+                    <div class="filter-categories">
+                        <button class="filter-btn active" data-category="all">All Projects</button>
+                        <button class="filter-btn" data-category="web">Web Development</button>
+                        <button class="filter-btn" data-category="mobile">Mobile Apps</button>
+                        <button class="filter-btn" data-category="design">UI/UX Design</button>
+                        <button class="filter-btn" data-category="data">Data Science</button>
+                        <button class="filter-btn" data-category="ai">AI/ML</button>
+                    </div>
+                </div>
+                <div class="new-project">
+                    <button class="btn btn-primary" id="new-project-btn">
+                        <i data-feather="plus"></i> New Project
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be loaded here via JavaScript -->
+            </div>
+            <div id="no-projects-message" class="hidden">
+                <p>No projects found matching your criteria.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Project Modal -->
+    <div class="modal" id="new-project-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create New Project</h2>
+                <button class="modal-close" id="modal-close">
+                    <i data-feather="x"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="new-project-form">
+                    <div class="form-group">
+                        <label for="project-title">Project Title*</label>
+                        <input type="text" id="project-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-description">Description*</label>
+                        <textarea id="project-description" rows="4" required placeholder="Describe your project, goals, and what you're looking for in team members"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-specialization">Specialization*</label>
+                        <select id="project-specialization" required>
+                            <option value="">Select a specialization</option>
+                            <option value="web">Web Development</option>
+                            <option value="mobile">Mobile App Development</option>
+                            <option value="design">UI/UX Design</option>
+                            <option value="data">Data Science</option>
+                            <option value="ai">AI/Machine Learning</option>
+                            <option value="game">Game Development</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-skills">Required Skills*</label>
+                        <div class="skills-input-container">
+                            <input type="text" id="project-skills" placeholder="Add skills needed for this project">
+                            <button type="button" id="add-skill-btn">Add</button>
+                        </div>
+                        <div class="skills-tags" id="skills-tags"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="team-size">Team Size*</label>
+                            <input type="number" id="team-size" min="1" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="deadline">Deadline*</label>
+                            <input type="date" id="deadline" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-requirements">Requirements & Additional Information</label>
+                        <textarea id="project-requirements" rows="3" placeholder="List any specific requirements, expectations, or additional information for potential team members"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="commitment-level">Time Commitment</label>
+                        <select id="commitment-level">
+                            <option value="low">Low (0-5 hours/week)</option>
+                            <option value="medium" selected>Medium (5-10 hours/week)</option>
+                            <option value="high">High (10+ hours/week)</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-full">Create Project</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Project Detail Modal -->
+    <div class="modal" id="project-detail-modal">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h2 id="detail-title">Project Title</h2>
+                <button class="modal-close" id="detail-close">
+                    <i data-feather="x"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="project-detail-content">
+                    <div class="project-detail-header">
+                        <div class="project-creator-info">
+                            <img id="detail-creator-avatar" src="" alt="Creator" class="creator-avatar">
+                            <div>
+                                <div id="detail-creator-name" class="creator-name"></div>
+                                <div class="project-posted-date">Posted on <span id="detail-created-date"></span></div>
+                            </div>
+                        </div>
+                        <div class="project-detail-category" id="detail-category"></div>
+                    </div>
+                    
+                    <div class="project-detail-description">
+                        <h3>Project Description</h3>
+                        <p id="detail-description"></p>
+                    </div>
+                    
+                    <div class="project-detail-grid">
+                        <div class="project-detail-col">
+                            <div class="project-detail-item">
+                                <h3>Required Skills</h3>
+                                <div class="detail-skills" id="detail-skills"></div>
+                            </div>
+                            
+                            <div class="project-detail-item">
+                                <h3>Requirements</h3>
+                                <p id="detail-requirements"></p>
+                            </div>
+                        </div>
+                        
+                        <div class="project-detail-col">
+                            <div class="project-detail-info">
+                                <div class="info-item">
+                                    <i data-feather="users"></i>
+                                    <div>
+                                        <h4>Team Size</h4>
+                                        <p id="detail-team-size"></p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i data-feather="calendar"></i>
+                                    <div>
+                                        <h4>Deadline</h4>
+                                        <p id="detail-deadline"></p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i data-feather="clock"></i>
+                                    <div>
+                                        <h4>Time Commitment</h4>
+                                        <p id="detail-commitment"></p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i data-feather="tag"></i>
+                                    <div>
+                                        <h4>Category</h4>
+                                        <p id="detail-specialization"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-detail-actions">
+                        <button class="btn btn-primary btn-lg">
+                            <i data-feather="user-plus"></i> Apply to Join
+                        </button>
+                        <button class="btn btn-outline btn-lg">
+                            <i data-feather="message-square"></i> Contact Creator
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>SquadUp</h2>
+                    <p>Connect. Collaborate. Create.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-feather="twitter"></i></a>
+                        <a href="#"><i data-feather="facebook"></i></a>
+                        <a href="#"><i data-feather="instagram"></i></a>
+                        <a href="#"><i data-feather="github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest updates.</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SquadUp. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/ui.js"></script>
+    <script>
+        // Initialize Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
